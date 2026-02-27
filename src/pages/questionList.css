@@ -1,0 +1,52 @@
+.question-list-page {
+  padding: 40px;
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+}
+
+.question-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.question-item {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.2);
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.question-number {
+  color: #facc15;
+}
+
+.correct-answer {
+  color: #22c55e;
+}
+
+.question-text {
+  margin-bottom: 10px;
+}
+
+.answer-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.answer-list li {
+  padding: 5px 0;
+}
+
+.correct-answer-item {
+  color: #22c55e;
+  font-weight: bold;
+}
